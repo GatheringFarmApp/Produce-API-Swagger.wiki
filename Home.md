@@ -1,4 +1,4 @@
-![gathering-logo](https://image.ibb.co/cK1npw/Logo_final2.jpg)
+![gathering-logo](https://image.ibb.co/bSLLbb/Logo_final2_copy.jpg)
 
 This is the official wiki for [Gathering](https://www.gathering.farm/)'s Public Produce API.
 
